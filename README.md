@@ -1,0 +1,2 @@
+# FinBot
+Finbot v1
